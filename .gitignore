@@ -1,0 +1,23 @@
+# Змінні оточення та секрети
+.env
+.env.*
+!.env.example
+
+# Операційні системи
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редактори коду та IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Логи та тимчасові файли
+*.log
+logs/
+tmp/
+temp/
+*.bak
